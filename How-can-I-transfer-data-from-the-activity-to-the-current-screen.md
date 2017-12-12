@@ -1,0 +1,1 @@
+* How can I transfer data from the activity to the current screen
